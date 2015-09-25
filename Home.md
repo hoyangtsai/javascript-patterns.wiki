@@ -13,3 +13,8 @@ JSLint提示你這麼做；原因是他對 ++ 和 -- 提示「過度使用伎倆
 __ Page 42 __
 
 「空白物件（blank object）」和「空物件（empty object）」只是為了簡化，Javascript裡並沒有真正空的物件，即使是最簡單的 {} 物件也會有繼承自Object.prototype的屬性和方法。而「空」物件我們將解釋為，一個物件，除了繼承來的屬性之外沒有自己的屬性。
+
+__ Page 54 __
+
+Javascript有五種原始型別：數值、字串、布林、null和undefined。除了null和undefined之外，其餘三種型別都有原始型別包裹物件（primitive wrapper objects）。包裹物件可以使用內建的建構式Number()、String()、Boolean()來建立。
+
