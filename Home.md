@@ -16,5 +16,5 @@ __ Page 42 __
 
 __ Page 54 __
 
-Javascript有五種原始型別：數值、字串、布林、null 和 undefined。除了 null 和 undefined 之外，其餘三種型別都有原始型別包裹物件（primitive wrapper objects）。包裹物件可以使用內建的建構式Number()、String() 和 Boolean()來建立。
+Javascript 有五種原始型別：數值、字串、布林、null 和 undefined。除了 null 和 undefined 之外，其餘三種型別都有原始型別包裹物件（primitive wrapper objects）。包裹物件可以使用內建的建構式 Number()、String() 和 Boolean()來建立。
 
