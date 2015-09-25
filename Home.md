@@ -6,7 +6,7 @@ i = i + 1
 
 i += 1
 
-JSLint提示你這麼做；原因是他對 ++ 和 -- 提示「過度使用伎倆」（excessive trickiness）。如果你不同意這點，你可以將JSLint的設定值plusplus設為false（預設為true）。
+JSLint 提示你這麼做；原因是他對 ++ 和 -- 提示「過度使用伎倆」（excessive trickiness）。如果你不同意這點，你可以將 JSLint 的設定值 plusplus 設為 false（預設為true）。
 
 ## 第三章
 ### 物件實字
@@ -16,5 +16,5 @@ __ Page 42 __
 
 __ Page 54 __
 
-Javascript有五種原始型別：數值、字串、布林、null和undefined。除了null和undefined之外，其餘三種型別都有原始型別包裹物件（primitive wrapper objects）。包裹物件可以使用內建的建構式Number()、String()、Boolean()來建立。
+Javascript有五種原始型別：數值、字串、布林、null 和 undefined。除了 null 和 undefined 之外，其餘三種型別都有原始型別包裹物件（primitive wrapper objects）。包裹物件可以使用內建的建構式Number()、String() 和 Boolean()來建立。
 
