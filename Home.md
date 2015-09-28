@@ -1,9 +1,10 @@
 ## 第二章
 ### for 迴圈
 __ Page 17 __
-
+```javascript
 i = i + 1   
-i += 1   
+i += 1
+```
 JSLint 提示你這麼做；原因是他對 ++ 和 -- 提示「過度使用伎倆」（excessive trickiness）。如果你不同意這點，你可以將 JSLint 的設定值 plusplus 設為 false（預設為true）。
 
 ## 第三章
