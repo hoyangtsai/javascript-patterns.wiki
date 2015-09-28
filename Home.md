@@ -32,10 +32,22 @@ https://github.com/hoyangt/js-pattern/blob/master/ch3_p55_number_and_object.js
 __ Page 62 __
 
 函式宣告式只能出現在「program code」裡面，意思是在函式本體中，或在全域空間中。它門的定義無法賦值給變數或屬性，或作為其他函式的參數。
+```javascript
+// 全域作用域
+function foo() {}
+
+function local() {
+  // 區域作用域
+  function bar() {}
+  return bar;
+}
+```
 
 __ Page 63 __
 
 `Hint`
 技術上是可以將一個具名函式表示式指派給有著另一個名稱的變數，例如：  
+```javascript
 var foo = function bar() {};   
+```
 然後這種方法產生的行為在某些瀏覽器（IE）上未被正確的實作，所以不建議用這種模式。
