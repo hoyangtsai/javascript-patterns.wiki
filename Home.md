@@ -18,6 +18,13 @@ __ Page 54 __
 Javascript 有五種原始型別：數值、字串、布林、null 和 undefined。除了 null 和 undefined 之外，其餘三種型別都有原始型別包裹物件（primitive wrapper objects）。包裹物件可以使用內建的建構式 Number()、String() 和 Boolean()來建立。
 
 原始數值和數值物件的差異，參考下面的範例：   
+```javascript
+var n = 100;
+console.log(typeof n); // "number"
+
+var nobj = new Number(100);
+console.log(typeof nobje); // "object"
+```
 https://github.com/hoyangt/js-pattern/blob/master/ch3_p55_number_and_object.js
 
 ## 第四章
