@@ -25,7 +25,6 @@ console.log(typeof n); // "number"
 var nobj = new Number(100);
 console.log(typeof nobje); // "object"
 ```
-https://github.com/hoyangt/js-pattern/blob/master/ch3_p55_number_and_object.js
 
 ## 第四章
 ### 函式的 name 屬性
