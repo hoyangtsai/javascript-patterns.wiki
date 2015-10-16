@@ -51,3 +51,14 @@ __ Page 63 __
 var foo = function bar() {};   
 ```
 然後這種方法產生的行為在某些瀏覽器（IE）上未被正確的實作，所以不建議用這種模式。
+
+
+## 第五章
+### method() 方法
+__ Page 115 __
+
+對於習慣用 class 思考的程式員，Javascript 可能會讓他們感到困惑，這就是為什麼有些程式員會選擇試圖將 Javascript 編寫的更class-like。Douglas Crockford 所提出的 method() 方法，其概念就是其中一個嘗試。讓 Javascript 變得 class-like 並不是一種推薦的方式，但儘管如此，這還是一種很有趣的模式，可能會在某些應用中碰到。
+
+使用建構式看起來就像在 Java 中使用 class，也讓你可以在建構式本體中，新增實體的屬性到 this。不過，在 this 上新增方法是沒有效率的，因為會造成方法在每個實體上都重新建立，於是浪費更多記憶體。這就是為什麼可重用的方法應新增在建構式的 prototype 屬性中。
+
+https://github.com/hoyangtsai/javascript-patterns/blob/master/ch5-p116-method.js
